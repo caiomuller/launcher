@@ -1,0 +1,24 @@
+{
+  "name": "launcher",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Spike descartável da Fase 0. O launcher ainda não existe.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "spike": "tsx spikes/modrinth-match/src/cli.ts",
+    "test": "tsx --test spikes/modrinth-match/test/hash.test.ts spikes/modrinth-match/test/zip-sem-json.test.ts spikes/modrinth-match/test/zip-sem-jars.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "fflate": "^0.8.4"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
